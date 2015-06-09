@@ -1,0 +1,1 @@
+This page logs various consideration of StreamSwitch design
