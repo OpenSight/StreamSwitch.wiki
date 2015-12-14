@@ -21,3 +21,7 @@ The following list the package name according to the StreamSwitch components whi
 4. ffmpeg_demuxer_source
 
     * [ffmpeg-2.8.tar.bz2](http://streamswitch.opensight.cn/downloads/ffmpeg-2.8.tar.bz2)    
+
+5. ffmpeg_sender
+
+    * [ffmpeg-2.8.tar.bz2](http://streamswitch.opensight.cn/downloads/ffmpeg-2.8.tar.bz2)   
